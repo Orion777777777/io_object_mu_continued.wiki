@@ -9,7 +9,7 @@
 
 ## Recommended Method — Install from ZIP
 
-1. Download the latest release from the GitHub [[Releases](https://github.com/Orion777777777/io_object_mu_continued/releases)](https://github.com/Orion777777777/io_object_mu_continued/releases) page as a `.zip` file.
+1. Download the latest release from the GitHub [[Releases](https://github.com/Orion777777777/io_object_mu_continued)](https://github.com/Orion777777777/io_object_mu_continued/releases) page as a `.zip` file.
 2. Open Blender.
 3. Go to **Edit → Preferences → Add-ons**.
 4. Click **Install…** (top-right button).
