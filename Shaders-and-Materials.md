@@ -28,7 +28,7 @@ Found in **Material Properties > Mu Shader** (visible when a material is selecte
 4. Select a preset from the **Shader Presets** dropdown  
    *(requires [[Preferences#installing-presets|preset installation]])*
 5. Adjust shader name, textures, and colors as needed
-6. Export the part with [[Exporting]] | Export Mu
+6. Export the part with [Exporting](Exporting.md)
 
 > **Note:**  
 > The Blender material node tree is rebuilt automatically when you apply a preset or click the **Rebuild** button.  
