@@ -12,13 +12,13 @@
 Page | Description
 -- | --
 [[Installation]] | How to install the addon in Blender
-[[Importing .mu files | Import]]
-[[Exporting to .mu | Export]]
+[[Importing .mu files]] | Import
+[[Exporting to .mu]] | Export
 [[Colliders]] | Create and configure physics colliders
-[[Shaders & Materials | Shaders]]
-[[Craft Import | Craft-Import]]
+[[Shaders & Materials]] | Shaders
+[[Craft Import]] | Craft-Import
 [[Tools]] | Additional tools (hierarchy, wings, scale…)
-[[Known Issues & Limitations | Known-Issues]]
+[[Known Issues & Limitations]] | Known-Issues
 
 
 <hr>
