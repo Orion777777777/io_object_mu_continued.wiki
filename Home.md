@@ -1,3 +1,7 @@
+# Warning  
+
+**This wiki is still in heavy developpment. Some informations are outdated, some will not work, and the structure of the wiki itself is still not finished
+
 # Welcome to the wiki for **io_object_mu_continued**
 
 A Blender addon to import and export `.mu` files used by **Kerbal Space Program (KSP)**.
