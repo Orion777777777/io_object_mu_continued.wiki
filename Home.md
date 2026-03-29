@@ -1,28 +1,3 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>io_object_mu (continued) — Wiki</h1>
-<p>Welcome to the wiki for <strong>io_object_mu_continued</strong>, a Blender addon to import and export <code>.mu</code> files used by <strong>Kerbal Space Program (KSP)</strong>.</p>
-<p>This project is a port of the original <a href="https://github.com/taniwha/io_object_mu">io_object_mu</a> addon by taniwha, updated for <strong>Blender 5.1+</strong>.</p>
-<blockquote>
-<p>⚠️ <strong>Status: pre-alpha.</strong> The addon is functional but unstable. Always <strong>back up your files</strong> before use.</p>
-</blockquote>
-<hr>
-<h2>Wiki Pages</h2>
-
-Page | Description
--- | --
-[[Installation]] | How to install the addon in Blender
-[[Import]] | Importing .mu files
-[[Export]] | Exporting to .mu
-[[Colliders]] | Create and configure physics colliders
-[[Shaders]] | Shaders & Materials
-[[Craft-Import]] | Craft Import
-[[Tools]] | Additional tools (hierarchy, wings, scale…)
-[[Known-Issues]] | Known Issues & Limitations
-
-
-<hr>
-<h2>Key Features</h2>
 Welcome to the wiki for **io_object_mu_continued**, a Blender addon to import and export `.mu` files used by **Kerbal Space Program (KSP)**.
 
 This project is a port of the original [[io_object_mu](https://github.com/taniwha/io_object_mu)](https://github.com/taniwha/io_object_mu) addon by taniwha, updated for **Blender 5.1+**.
@@ -35,14 +10,14 @@ This project is a port of the original [[io_object_mu](https://github.com/taniwh
 
 | Page | Description |
 |------|-------------|
-| [[Installation]] | How to install the addon in Blender |
-| [[Importing .mu files|Import]] | Import a KSP model into Blender |
-| [[Exporting to .mu|Export]] | Export a Blender model to the KSP format |
-| [[Colliders]] | Create and configure physics colliders |
-| [[Shaders & Materials|Shaders]] | Set up KSP materials in Blender |
-| [[Craft Import|Craft-Import]] | Import a full `.craft` file |
-| [[Tools]] | Additional tools (hierarchy, wings, scale…) |
-| [[Known Issues & Limitations|Known-Issues]] | Current state, known bugs, supported parts |
+| [[Installation]] | How to install the addon in Blender
+| [[Import]] | Importing .mu files
+| [[Export]] | Exporting to .mu
+| [[Colliders]] | Create and configure physics colliders
+| [[Shaders]] | Shaders & Materials
+| [[Craft-Import]] | Craft Import
+| [[Tools]] | Additional tools (hierarchy, wings, scale…)
+| [[Known-Issues]] | Known Issues & Limitations
 
 ---
 
