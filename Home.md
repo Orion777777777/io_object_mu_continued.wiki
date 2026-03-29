@@ -2,7 +2,7 @@ Welcome to the wiki for **io_object_mu_continued**, a Blender addon to import an
 
 This project is a port of the original [[io_object_mu](https://github.com/taniwha/io_object_mu)](https://github.com/taniwha/io_object_mu) addon by taniwha, updated for **Blender 5.1+**.
 
-> ⚠️ **Status: pre-alpha.** The addon is functional but unstable. Always **back up your files** before use.
+> ⚠️ **Status: pre-alpha.** The addon is functional but unstable. Always **back up your files** before use.  
 > ⚠️ **Some parts of the documentation may be outdated or not work properly**
 
 ---
