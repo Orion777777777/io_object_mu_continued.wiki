@@ -1,3 +1,28 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1>io_object_mu (continued) — Wiki</h1>
+<p>Welcome to the wiki for <strong>io_object_mu_continued</strong>, a Blender addon to import and export <code>.mu</code> files used by <strong>Kerbal Space Program (KSP)</strong>.</p>
+<p>This project is a port of the original <a href="https://github.com/taniwha/io_object_mu">io_object_mu</a> addon by taniwha, updated for <strong>Blender 5.1+</strong>.</p>
+<blockquote>
+<p>⚠️ <strong>Status: pre-alpha.</strong> The addon is functional but unstable. Always <strong>back up your files</strong> before use.</p>
+</blockquote>
+<hr>
+<h2>Wiki Pages</h2>
+
+Page | Description
+-- | --
+[[Installation]] | How to install the addon in Blender
+[[Importing .mu files | Import]]
+[[Exporting to .mu | Export]]
+[[Colliders]] | Create and configure physics colliders
+[[Shaders & Materials | Shaders]]
+[[Craft Import | Craft-Import]]
+[[Tools]] | Additional tools (hierarchy, wings, scale…)
+[[Known Issues & Limitations | Known-Issues]]
+
+
+<hr>
+<h2>Key Features</h2>
 Welcome to the wiki for **io_object_mu_continued**, a Blender addon to import and export `.mu` files used by **Kerbal Space Program (KSP)**.
 
 This project is a port of the original [[io_object_mu](https://github.com/taniwha/io_object_mu)](https://github.com/taniwha/io_object_mu) addon by taniwha, updated for **Blender 5.1+**.
