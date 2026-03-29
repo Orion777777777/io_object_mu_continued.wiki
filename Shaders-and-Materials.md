@@ -26,7 +26,7 @@ Found in **Material Properties > Mu Shader** (visible when a material is selecte
 2. Create or select a material
 3. Open the **Mu Shader** panel
 4. Select a preset from the **Shader Presets** dropdown  
-   *(requires [[Preferences#installing-presets|preset installation]])*
+   *(requires [Installing Presets](Preferences.md#installing-presets))*
 5. Adjust shader name, textures, and colors as needed
 6. Export the part with [Exporting](Exporting.md)
 
