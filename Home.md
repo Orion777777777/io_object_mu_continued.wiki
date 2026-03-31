@@ -22,8 +22,8 @@
 | [[Import]] | Import a `.mu` file |
 | [[Export]] | Export a `.mu` file |
 | [[Colliders]] | Create and configure colliders |
-| [[Shaders-et-Matériaux]] | KSP shader system in Blender |
-| [[Outils-Mu-Hierarchy]] | Hierarchy and scaling tools |
+| [[Shaders-and-materials]] | KSP shader system in Blender |
+| [[d]] | Hierarchy and scaling tools |
 | [[Import-Craft]] | Import a complete KSP ship (`.craft`) |
 | [[Bugs-Connus]] | Known limitations and behaviors |
 | [[Crédits]] | Authors and resources |
