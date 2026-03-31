@@ -1,8 +1,8 @@
 # io_object_mu_continued — Wiki
 
-> ## DISCLAIMER — UNSTABLE PLUGIN
+> ## ⚠️ DISCLAIMER — UNSTABLE PLUGIN
 >
-> ⚠️ **This plugin is in pre-alpha and considered unstable.**
+> **This plugin is in pre-alpha and considered unstable.**
 > It may cause unexpected errors, corrupt Blender scene data, or produce invalid `.mu` files.
 > **Always back up your project before using this plugin. Never work directly on production files.**
 
@@ -22,11 +22,11 @@
 | [[Import]] | Import a `.mu` file |
 | [[Export]] | Export a `.mu` file |
 | [[Colliders]] | Create and configure colliders |
-| [[Shaders-and-materials]] | KSP shader system in Blender |
-| [[d]] | Hierarchy and scaling tools |
+| [[Shaders-and-Materials]] | KSP shader system in Blender |
+| [[Tools-Mu-Hierarchy]] | Hierarchy and scaling tools |
 | [[Import-Craft]] | Import a complete KSP ship (`.craft`) |
-| [[Bugs-Connus]] | Known limitations and behaviors |
-| [[Crédits]] | Authors and resources |
+| [[Known-Bugs]] | Known limitations and behaviors |
+| [[Credits]] | Authors and resources |
 
 ---
 
