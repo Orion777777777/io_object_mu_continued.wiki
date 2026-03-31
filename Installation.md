@@ -14,7 +14,7 @@
 
 ## Manual Installation
 
-1. Download the repository as a `.zip` (use the *Code → Download ZIP* button on GitHub).
+1. Download the latest release of the plugin.
 2. Open Blender.
 3. Go to **Edit → Preferences → Add-ons**.
 4. Click **Install...** at the top right.
