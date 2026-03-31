@@ -20,6 +20,7 @@
 4. Click **Install from disk** at the top right.
 5. Select the downloaded `.zip` file.
 6. Enable the plugin by checking the box next to **"Mu model format (KSP)"**.
+7. (**Optionnal** look into the plugin settings and import ksp shaders)
 
 > **Note:** Do not unzip the `.zip` before installing. Blender handles the archive directly.
 
