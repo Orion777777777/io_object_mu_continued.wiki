@@ -17,7 +17,7 @@
 1. Download the latest release of the plugin.
 2. Open Blender.
 3. Go to **Edit → Preferences → Add-ons**.
-4. Click **Install...** at the top right.
+4. Click **Install from disk** at the top right.
 5. Select the downloaded `.zip` file.
 6. Enable the plugin by checking the box next to **"Mu model format (KSP)"**.
 
