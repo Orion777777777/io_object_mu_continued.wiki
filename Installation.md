@@ -1,7 +1,7 @@
 # Installation
 
-> ## ⚠️ DISCLAIMER
-> This plugin is **pre-alpha and unstable**. Always back up your work before use.
+> ## DISCLAIMER
+> ⚠️ This plugin is **pre-alpha and unstable**. Always back up your work before use.
 
 ---
 
