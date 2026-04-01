@@ -17,7 +17,7 @@ The path to the **GameData** folder of your KSP installation must be set in the 
 
 **Edit → Preferences → Add-ons → Mu model format (KSP) → GameData**
 
-Enter the absolute path to your `GameData` folder, for example:
+Enter the absolute path to your `GameData` folder, for example:  
 C:/Program Files (x86)/Steam/steamapps/common/Kerbal Space Program/GameData
 
 Without this setting, craft import will not work.
