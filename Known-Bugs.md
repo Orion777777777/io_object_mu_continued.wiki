@@ -1,7 +1,7 @@
 # Known Bugs
 
-> ## DISCLAIMER ⚠️
-> This plugin is **pre-alpha and unstable**. Always back up your work before use.
+> ## DISCLAIMER
+> ⚠️ This plugin is **pre-alpha and unstable**. Always back up your work before use.
 
 ---
 
@@ -23,6 +23,8 @@
 The following parts have **defective export animations** (may work partially):
 
 ### Stock KSP Parts
+
+> Mostly untested for the current version of the port
 
 - `HeatShield.mu`
 - `turboJet.mu`
