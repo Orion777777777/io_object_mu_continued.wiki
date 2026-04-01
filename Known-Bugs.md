@@ -24,7 +24,7 @@ The following parts have **defective export animations** (may work partially):
 
 ### Stock KSP Parts
 
-> Mostly untested for the current version of the port
+> ⚠️ Mostly untested for the current version of the port
 
 - `HeatShield.mu`
 - `turboJet.mu`
