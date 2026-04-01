@@ -22,9 +22,9 @@
 
 The following parts have **defective export animations** (may work partially):
 
-### Stock KSP Parts
-
 > ⚠️ Mostly untested for the current version of the port
+
+### Stock KSP Parts
 
 - `HeatShield.mu`
 - `turboJet.mu`
